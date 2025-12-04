@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our curated list of adventure travel destinations. From mountains to oceans, find your perfect adventure.">
+    <title>Destinations - AdventureQuest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h2>AdventureQuest</h2>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html" class="active">Destinations</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Explore Destinations</h1>
+            <p>Discover breathtaking adventures around the globe</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-wrapper">
+                <button class="filter-btn active" data-filter="all">All Adventures</button>
+                <button class="filter-btn" data-filter="mountain">Mountain</button>
+                <button class="filter-btn" data-filter="water">Water Sports</button>
+                <button class="filter-btn" data-filter="desert">Desert</button>
+                <button class="filter-btn" data-filter="jungle">Jungle</button>
+                <button class="filter-btn" data-filter="extreme">Extreme</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="destinations-page">
+        <div class="container">
+            <div class="destinations-grid" id="destinationsGrid">
+                <div class="destination-card" data-category="mountain">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Mount Everest">
+                        <div class="card-overlay"></div>
+                        <span class="card-badge">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🧗 Mountain Climbing</span>
+                        <h3>🏔️ Mount Everest Base Camp</h3>
+                        <p>Experience the ultimate mountaineering adventure with a trek to the base of the world's highest peak.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 14 Days</span>
+                            <span class="detail-item">👥 Max 12</span>
+                            <span class="detail-item">📍 Nepal</span>
+                            <span class="detail-item">⛰️ Difficulty: Hard</span>
+                            <span class="detail-item">⭐ 4.9</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $2,499</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="water">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" alt="Great Barrier Reef">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🤿 Scuba Diving</span>
+                        <h3>🌊 Great Barrier Reef</h3>
+                        <p>Dive into one of the world's most spectacular underwater ecosystems with certified instructors.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 7 Days</span>
+                            <span class="detail-item">👥 Max 8</span>
+                            <span class="detail-item">📍 Australia</span>
+                            <span class="detail-item">🌊 Difficulty: Medium</span>
+                            <span class="detail-item">⭐ 4.8</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $1,899</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="desert">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800" alt="Sahara Desert">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🐪 Desert Safari</span>
+                        <h3>🏜️ Sahara Desert Expedition</h3>
+                        <p>Journey through golden dunes, experience Bedouin culture, and sleep under the stars.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 5 Days</span>
+                            <span class="detail-item">👥 Max 15</span>
+                            <span class="detail-item">📍 Morocco</span>
+                            <span class="detail-item">🔥 Difficulty: Easy</span>
+                            <span class="detail-item">⭐ 4.7</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $1,599</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="jungle">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Amazon Rainforest">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🌴 Jungle Trekking</span>
+                        <h3>🐾 Amazon Rainforest</h3>
+                        <p>Navigate through the world's largest rainforest and discover incredible biodiversity.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 10 Days</span>
+                            <span class="detail-item">👥 Max 10</span>
+                            <span class="detail-item">📍 Brazil</span>
+                            <span class="detail-item">🌿 Difficulty: Medium</span>
+                            <span class="detail-item">⭐ 4.9</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $2,199</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="mountain">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1464822759844-d150ad6bfb46?w=800" alt="Swiss Alps">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🏔️ Mountain Climbing</span>
+                        <h3>🇨🇭 Swiss Alps Adventure</h3>
+                        <p>Climb pristine peaks and enjoy breathtaking alpine scenery in the heart of Europe.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 8 Days</span>
+                            <span class="detail-item">👥 Max 10</span>
+                            <span class="detail-item">📍 Switzerland</span>
+                            <span class="detail-item">⛰️ Difficulty: Medium</span>
+                            <span class="detail-item">⭐ 4.8</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $2,299</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="water">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800" alt="Maldives">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🏄 Water Sports</span>
+                        <h3>🏝️ Maldives Water Sports</h3>
+                        <p>Snorkeling, kayaking, and paddleboarding in crystal-clear turquoise waters.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 6 Days</span>
+                            <span class="detail-item">👥 Max 12</span>
+                            <span class="detail-item">📍 Maldives</span>
+                            <span class="detail-item">🌊 Difficulty: Easy</span>
+                            <span class="detail-item">⭐ 4.9</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $1,799</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="extreme">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800" alt="Skydiving">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🚀 Extreme Sports</span>
+                        <h3>🪂 New Zealand Skydiving</h3>
+                        <p>Experience the ultimate adrenaline rush with tandem skydiving over stunning landscapes.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 3 Days</span>
+                            <span class="detail-item">👥 Max 6</span>
+                            <span class="detail-item">📍 New Zealand</span>
+                            <span class="detail-item">⚡ Difficulty: Hard</span>
+                            <span class="detail-item">⭐ 5.0</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $899</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="jungle">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800" alt="Costa Rica">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🌿 Jungle Trekking</span>
+                        <h3>🇨🇷 Costa Rica Rainforest</h3>
+                        <p>Explore lush jungles, spot exotic wildlife, and experience incredible biodiversity.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 9 Days</span>
+                            <span class="detail-item">👥 Max 12</span>
+                            <span class="detail-item">📍 Costa Rica</span>
+                            <span class="detail-item">🌴 Difficulty: Easy</span>
+                            <span class="detail-item">⭐ 4.8</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $1,999</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-category="desert">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800" alt="Atacama Desert">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">🏜️ Desert Safari</span>
+                        <h3>🌌 Atacama Desert</h3>
+                        <p>Discover the world's driest desert with stargazing, geysers, and salt flats.</p>
+                        <div class="card-details">
+                            <span class="detail-item">⏱️ 7 Days</span>
+                            <span class="detail-item">👥 Max 10</span>
+                            <span class="detail-item">📍 Chile</span>
+                            <span class="detail-item">🔥 Difficulty: Medium</span>
+                            <span class="detail-item">⭐ 4.7</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">From $1,699</span>
+                            <a href="contact.html" class="card-link">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AdventureQuest</h3>
+                    <p>Your gateway to epic travel adventures around the world. Discover, explore, and create unforgettable memories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Adventure Types</h4>
+                    <ul>
+                        <li><a href="destinations.html">Mountain Climbing</a></li>
+                        <li><a href="destinations.html">Scuba Diving</a></li>
+                        <li><a href="destinations.html">Desert Safari</a></li>
+                        <li><a href="destinations.html">Jungle Trekking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                        <a href="#" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AdventureQuest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

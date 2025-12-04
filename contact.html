@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with AdventureQuest to plan your next adventure. Contact us for bookings, inquiries, or custom travel packages.">
+    <title>Contact Us - AdventureQuest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h2>AdventureQuest</h2>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <p>Let's plan your next adventure together</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have questions about our adventures? Want to customize a trip? We're here to help! Reach out to us through any of the following methods.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@adventurequest.com</p>
+                                <p>bookings@adventurequest.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+1 (555) 123-4567</p>
+                                <p>Mon-Fri: 9AM - 6PM EST</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h3>Address</h3>
+                                <p>123 Adventure Street</p>
+                                <p>Travel City, TC 12345</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-contact">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">Facebook</a>
+                            <a href="#" aria-label="Instagram">Instagram</a>
+                            <a href="#" aria-label="Twitter">Twitter</a>
+                            <a href="#" aria-label="YouTube">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="destination">Destination Interest</label>
+                            <select id="destination" name="destination">
+                                <option value="">Select a destination</option>
+                                <option value="mountain">Mountain Climbing</option>
+                                <option value="water">Water Sports</option>
+                                <option value="desert">Desert Safari</option>
+                                <option value="jungle">Jungle Trekking</option>
+                                <option value="extreme">Extreme Sports</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What's included in the adventure packages?</h3>
+                    <p>All packages include accommodation, meals, expert guides, safety equipment, and transportation. Specific inclusions vary by destination.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do I need prior experience?</h3>
+                    <p>Most adventures are suitable for beginners, but some require basic fitness levels. We'll guide you on requirements when you book.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What's the cancellation policy?</h3>
+                    <p>Full refunds available up to 30 days before departure. Partial refunds available up to 14 days before. See terms for details.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is travel insurance included?</h3>
+                    <p>Basic travel insurance is included, but we recommend additional coverage for high-risk activities. We can help you arrange this.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I customize my adventure?</h3>
+                    <p>Absolutely! We offer custom packages tailored to your preferences, group size, and budget. Contact us to discuss options.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What safety measures are in place?</h3>
+                    <p>All activities follow strict safety protocols. Our guides are certified, equipment is regularly inspected, and we maintain emergency response plans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AdventureQuest</h3>
+                    <p>Your gateway to epic travel adventures around the world. Discover, explore, and create unforgettable memories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Adventure Types</h4>
+                    <ul>
+                        <li><a href="destinations.html">Mountain Climbing</a></li>
+                        <li><a href="destinations.html">Scuba Diving</a></li>
+                        <li><a href="destinations.html">Desert Safari</a></li>
+                        <li><a href="destinations.html">Jungle Trekking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                        <a href="#" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AdventureQuest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
